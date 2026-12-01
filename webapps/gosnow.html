@@ -32,7 +32,7 @@
     button, input { font: inherit; }
     button { cursor: pointer; }
 
-    .app-shell { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+    .app-shell { width: min(1280px, calc(100% - 48px)); margin: 0 auto; }
 
     .topbar {
       height: 74px;
@@ -64,69 +64,13 @@
     .intro-copy { max-width: 520px; margin: 10px 0 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
     .date-chip { flex: 0 0 auto; padding: 10px 13px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: #617185; font-size: 12px; }
 
-    .summary {
-      position: relative;
-      overflow: hidden;
-      min-height: 197px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: center;
-      padding: 26px 36px;
-      border-radius: 19px;
-      background: linear-gradient(112deg, #22487f 0%, #3566a6 56%, #4f83bd 100%);
-      color: white;
-      box-shadow: 0 16px 36px rgb(40 79 131 / 18%);
-    }
-    .summary::after {
-      position: absolute;
-      right: -15px;
-      bottom: -96px;
-      width: 53%;
-      height: 235px;
-      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 250'%3E%3Cpath d='M0 220 145 45l75 87 90-105 145 183z' fill='%23fff' fill-opacity='.13'/%3E%3Cpath d='m145 45 34 41-32-12-22 26-21-9zm165-18 40 49-36-16-29 28-29-12z' fill='%23fff' fill-opacity='.7'/%3E%3Cpath d='m125 215 145-100 89 73 65-42 130 104H0z' fill='%231c3d6c' fill-opacity='.38'/%3E%3C/svg%3E") bottom right / contain no-repeat;
-      content: "";
-      pointer-events: none;
-    }
-    .summary-copy, .summary-stats { position: relative; z-index: 1; }
-    .summary-kicker { margin: 0 0 11px; color: #ccdcf3; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
-    .summary h2 { margin: 0; font-size: 23px; letter-spacing: -.6px; }
-    .summary-copy p:last-child { margin: 9px 0 0; color: #d3e1f2; font-size: 13px; }
-    .summary-stats { display: flex; justify-content: flex-end; gap: clamp(24px, 5vw, 62px); padding-right: 17px; }
-    .summary-stat span { display: block; color: #c9daef; font-size: 11px; }
-    .summary-stat strong { display: block; margin-top: 7px; font-size: 25px; letter-spacing: -.8px; }
-
     .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin: 34px 0 15px; }
     .section-heading h2 { margin: 0; font-size: 18px; letter-spacing: -.45px; }
     .resort-count { margin-left: 8px; color: #94a1af; font-size: 12px; font-weight: 500; }
-    .controls { display: flex; align-items: center; gap: 9px; }
-    .search-wrap { position: relative; }
-    .search-wrap svg { position: absolute; top: 50%; left: 12px; width: 15px; height: 15px; color: #91a0b0; transform: translateY(-50%); pointer-events: none; }
-    .search {
-      width: 206px;
-      height: 37px;
-      padding: 0 11px 0 35px;
-      border: 1px solid #e3e9f0;
-      border-radius: 10px;
-      outline: none;
-      background: white;
-      color: var(--ink);
-      font-size: 12px;
-    }
-    .search:focus { border-color: #9cb8e4; box-shadow: 0 0 0 3px #e7effb; }
-    .filter-select {
-      height: 37px;
-      padding: 0 29px 0 11px;
-      border: 1px solid #e3e9f0;
-      border-radius: 10px;
-      outline: none;
-      background: white;
-      color: #56677a;
-      font-size: 12px;
-    }
-    .resort-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+    .resort-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
     .resort-card {
       min-width: 0;
-      padding: 17px 17px 15px;
+      padding: 22px 22px 18px;
       border: 1px solid #edf0f4;
       border-radius: 15px;
       background: var(--surface);
@@ -135,9 +79,9 @@
     }
     .resort-card:hover { transform: translateY(-2px); box-shadow: 0 16px 38px rgb(35 61 91 / 10%); }
     .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
-    .location { display: flex; align-items: center; gap: 5px; color: #8997a7; font-size: 11px; }
+    .location { display: flex; align-items: center; gap: 5px; color: #8997a7; font-size: 12px; }
     .location svg { width: 13px; height: 13px; }
-    .resort-card h3 { margin: 5px 0 0; font-size: 16px; letter-spacing: -.3px; }
+    .resort-card h3 { margin: 5px 0 0; font-size: 19px; letter-spacing: -.3px; }
     .condition {
       flex: 0 0 auto;
       display: inline-flex;
@@ -147,39 +91,47 @@
       border-radius: 20px;
       background: #f0f5fd;
       color: #5578a8;
-      font-size: 10px;
+      font-size: 11px;
       font-weight: 650;
     }
     .condition.sun { background: #fff8e9; color: #a37925; }
     .condition.snow { background: #edf5ff; color: #4779b5; }
     .condition.rain { background: #f0f2f7; color: #68778b; }
-    .weather-main { display: flex; align-items: center; justify-content: space-between; min-height: 75px; margin-top: 7px; }
+    .weather-main { display: flex; align-items: center; justify-content: space-between; min-height: 82px; margin-top: 7px; }
     .weather-left { display: flex; align-items: center; gap: 12px; }
-    .weather-icon { width: 43px; text-align: center; font-size: 32px; line-height: 1; }
-    .temperature { font-size: 29px; font-weight: 650; letter-spacing: -1.3px; }
-    .weather-description { margin-top: 2px; color: #7e8d9d; font-size: 11px; }
-    .weather-side { color: #8392a2; font-size: 11px; line-height: 1.7; text-align: right; }
+    .weather-icon { width: 48px; text-align: center; font-size: 36px; line-height: 1; }
+    .temperature { font-size: 34px; font-weight: 650; letter-spacing: -1.3px; }
+    .weather-description { margin-top: 2px; color: #7e8d9d; font-size: 12px; }
+    .weather-side { color: #8392a2; font-size: 12px; line-height: 1.7; text-align: right; }
     .weather-side strong { color: #4a5e72; font-weight: 650; }
     .card-divider { height: 1px; margin: 5px 0 12px; background: #edf0f4; }
     .snow-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .snow-metric { display: flex; align-items: center; gap: 8px; }
-    .metric-icon { display: grid; width: 29px; height: 29px; flex: 0 0 29px; place-items: center; border-radius: 9px; background: #f0f5fb; color: #6483aa; font-size: 15px; }
-    .metric-copy span { display: block; color: #98a3b0; font-size: 9px; }
-    .metric-copy strong { display: block; margin-top: 2px; color: #405469; font-size: 12px; font-weight: 700; }
+    .metric-icon { display: grid; width: 32px; height: 32px; flex: 0 0 32px; place-items: center; border-radius: 9px; background: #f0f5fb; color: #6483aa; font-size: 17px; }
+    .metric-copy span { display: block; color: #8795a5; font-size: 11px; }
+    .metric-copy strong { display: block; margin-top: 2px; color: #405469; font-size: 15px; font-weight: 700; }
+    .forecast-label { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; color: #7d8b9b; font-size: 11px; }
+    .forecast-label a { color: #4779c7; font-weight: 700; text-decoration: none; }
+    .forecast-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; margin-top: 7px; }
+    .forecast-day { min-width: 0; padding: 9px 4px 8px; border-radius: 9px; background: #f7f9fc; text-align: center; }
+    .forecast-day span { display: block; }
+    .forecast-date { color: #7d8b9b; font-size: 11px; }
+    .forecast-icon { height: 28px; font-size: 21px; line-height: 28px; }
+    .forecast-temp { color: #405469; font-size: 12px; font-weight: 700; }
+    .forecast-snow { margin-top: 3px; color: #6483aa; font-size: 10px; }
     .piste-row { display: flex; align-items: center; justify-content: space-between; gap: 7px; margin-top: 13px; padding-top: 11px; border-top: 1px solid #f0f2f5; }
-    .piste-note { display: flex; align-items: center; gap: 6px; color: #78889a; font-size: 10px; }
+    .piste-note { display: flex; align-items: center; gap: 6px; color: #78889a; font-size: 12px; }
     .piste-note svg { width: 14px; height: 14px; color: #9aa8b7; }
-    .report-link { color: #4779c7; font-size: 10px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .report-link { color: #4779c7; font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap; }
     .report-link:hover { text-decoration: underline; }
     .card-error { padding: 10px 0; color: #a74b46; font-size: 11px; }
     .retry-button { margin-top: 7px; padding: 6px 9px; border: 1px solid #eed9d7; border-radius: 7px; background: #fff; color: #9e4e49; font-size: 10px; }
     .empty-state { grid-column: 1 / -1; padding: 42px 18px; border: 1px dashed #dce4ec; border-radius: 14px; color: #7b8b9b; text-align: center; font-size: 13px; }
     .loading { color: #91a0b0; font-size: 11px; }
 
-    .webcam-section { margin-top: 35px; }
-    .webcam-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
-    .webcam-card { overflow: hidden; min-width: 0; border: 1px solid #edf0f4; border-radius: 15px; background: #fff; box-shadow: var(--shadow); }
-    .webcam-image-wrap { position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: #e7edf4; }
+    .card-webcam { position: relative; overflow: hidden; aspect-ratio: 16 / 8; margin: 12px 0 10px; border-radius: 12px; background: #e7edf4; }
+    .card-webcam-info { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; color: #7d8b9b; font-size: 11px; }
+    .card-webcam-info a { color: #4779c7; font-weight: 700; text-decoration: none; white-space: nowrap; }
     .webcam-image { display: block; width: 100%; height: 100%; object-fit: cover; }
     .webcam-badge { position: absolute; top: 10px; left: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 6px 8px; border-radius: 20px; background: rgb(20 37 56 / 77%); color: #fff; font-size: 9px; font-weight: 700; }
     .webcam-badge .live-dot { width: 6px; height: 6px; box-shadow: 0 0 0 3px rgb(225 244 237 / 18%); }
@@ -200,9 +152,6 @@
 
     @media (max-width: 850px) {
       .resort-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .webcam-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .summary { padding: 24px; }
-      .summary-stats { gap: 25px; padding-right: 0; }
     }
     @media (max-width: 600px) {
       .app-shell { width: min(100% - 32px, 460px); }
@@ -212,16 +161,9 @@
       .intro { align-items: flex-start; }
       .intro-copy { font-size: 13px; }
       .date-chip { display: none; }
-      .summary { min-height: 0; grid-template-columns: 1fr; gap: 22px; padding: 22px; }
-      .summary h2 { font-size: 20px; }
-      .summary-stats { justify-content: flex-start; gap: 34px; }
-      .summary-stat strong { font-size: 22px; }
       .section-heading { align-items: flex-start; flex-direction: column; margin-top: 29px; }
-      .controls { width: 100%; }
-      .search-wrap { flex: 1; }
       .search { width: 100%; }
       .resort-grid { grid-template-columns: 1fr; gap: 11px; }
-      .webcam-grid { grid-template-columns: 1fr; gap: 11px; }
       .resort-card { padding: 16px; }
       footer { flex-direction: column; }
     }
@@ -255,47 +197,16 @@
         <div class="date-chip" id="today-date"></div>
       </section>
 
-      <section class="summary" aria-label="Alpen-Überblick">
-        <div class="summary-copy">
-          <p class="summary-kicker">Der Überblick</p>
-          <h2 id="summary-title">Die Berge im Check</h2>
-          <p id="summary-description">Aktuelle Wetter- und Schneemodelle für ausgewählte Alpenorte.</p>
-        </div>
-        <div class="summary-stats" aria-live="polite">
-          <div class="summary-stat"><span>Orte im Überblick</span><strong id="summary-resorts">—</strong></div>
-          <div class="summary-stat"><span>Mit Neuschnee heute</span><strong id="summary-snow">—</strong></div>
-          <div class="summary-stat"><span>Wetter geladen</span><strong id="summary-loaded">0</strong></div>
-        </div>
-      </section>
-
-      <section class="webcam-section" aria-labelledby="webcams-heading">
-        <div class="section-heading">
-          <h2 id="webcams-heading">Webcams <span class="resort-count">Livebilder aus den sieben Orten</span></h2>
-        </div>
-        <div class="webcam-grid" id="webcam-grid"></div>
-      </section>
-
       <section aria-labelledby="resorts-heading">
         <div class="section-heading">
-          <h2 id="resorts-heading">Skigebiete <span class="resort-count" id="result-count"></span></h2>
-          <div class="controls">
-            <label class="search-wrap">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
-              <input class="search" id="search" type="search" placeholder="Ort suchen …" aria-label="Skigebiete durchsuchen">
-            </label>
-            <select class="filter-select" id="filter" aria-label="Skigebiete filtern">
-              <option value="all">Alle Orte</option>
-              <option value="snow">Neuschnee</option>
-              <option value="sun">Sonnig</option>
-            </select>
-          </div>
+          <h2 id="resorts-heading">Skigebiete</h2>
         </div>
         <div class="resort-grid" id="resort-grid" aria-live="polite"></div>
       </section>
 
       <p class="footnote">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
-        Wetter und Schneehöhe sind Modellwerte von <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a> für den jeweiligen Ort. Die tatsächliche Schneelage kann abweichen. Pistenöffnungen und -zustand bitte im offiziellen Pistenbericht prüfen.
+        Die 5-Tage-Vorschau wird als Modellwert von <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a> angezeigt; Detailprognosen sind zusätzlich auf <a href="https://www.meteoblue.com/" target="_blank" rel="noreferrer">meteoblue</a> verlinkt. Die tatsächliche Schneelage kann abweichen. Pistenöffnungen und -zustand bitte im offiziellen Pistenbericht prüfen.
       </p>
     </main>
 
@@ -307,13 +218,13 @@
 
   <script>
     const resorts = [
-      { name: "Jaunpass", country: "Schweiz", elevation: 1508, latitude: 46.5930, longitude: 7.3340, report: "https://jaunpass.ch/", webcamImage: "https://images.bergfex.at/webcams/?id=2651&2", webcamPage: "https://www.bergfex.ch/jaunpass/webcams/c2651/", webcamLabel: "Jaunpass", webcamProvider: "Bergfex" },
-      { name: "Zweisimmen (Gstaad)", country: "Schweiz", elevation: 947, latitude: 46.5550, longitude: 7.3740, report: "https://www.gstaad.ch/de/erleben/winter/ski-snowboard", webcamImage: "https://images.bergfex.at/webcams/?id=15556&2", webcamPage: "https://www.bergfex.ch/gstaad/webcams/c15556/", webcamLabel: "Rinderberg Spitz", webcamProvider: "Bergfex" },
-      { name: "Belalp", country: "Schweiz", elevation: 2094, latitude: 46.3650, longitude: 7.9760, report: "https://www.belalp.ch/", webcamImage: "https://images.bergfex.at/webcams/?id=136&2&format=12", webcamPage: "https://www.bergfex.ch/belalp/webcams/", webcamLabel: "Hohbiel", webcamProvider: "Bergfex" },
-      { name: "Saas-Fee", country: "Schweiz", elevation: 1800, latitude: 46.1080, longitude: 7.9280, report: "https://www.saas-fee.ch/de", webcamImage: "https://images.bergfex.at/webcams/?id=15338&2&format=44", webcamPage: "https://www.saas-fee.ch/de/webcam", webcamLabel: "Mittelallalin", webcamProvider: "Saas-Fee / Bergfex" },
-      { name: "Gantrisch / Gurnigel", country: "Schweiz", elevation: 1590, latitude: 46.7450, longitude: 7.4550, report: "https://www.gantrisch.ch/", webcamImage: "https://webcam.pdcs.ch/gurnigel2/webcam_jpg.php", webcamPage: "https://www.gantrisch.ch/webcam/", webcamLabel: "Gurnigel", webcamProvider: "Naturpark Gantrisch" },
-      { name: "Les Prés-d'Orvin", country: "Schweiz", elevation: 1020, latitude: 47.1490, longitude: 7.1720, report: "https://www.presdorvin.ch/", webcamImage: "https://webcam.loipen.ch/llv_live.jpg", webcamPage: "https://www.loipen.ch/de/info-kontakt/webcams_panorama/", webcamLabel: "LLZ West", webcamProvider: "LLZ Les Prés-d'Orvin" },
-      { name: "Niederhorn", country: "Schweiz", elevation: 1950, latitude: 46.6980, longitude: 7.7730, report: "https://www.niederhorn.ch/", webcamImage: null, webcamPage: "https://niederhornbahn.roundshot.com/#/init-lang/de", webcamLabel: "Niederhornbahn", webcamProvider: "Roundshot" }
+      { name: "Jaunpass", country: "Schweiz", elevation: 1508, latitude: 46.5930, longitude: 7.3340, report: "https://jaunpass.ch/", meteobluePage: "https://www.meteoblue.com/de/wetter/woche/jaunpass_schweiz_12005424", webcamImage: "https://images.bergfex.at/webcams/?id=2651&2", webcamPage: "https://www.bergfex.ch/jaunpass/webcams/c2651/", webcamLabel: "Jaunpass", webcamProvider: "Bergfex" },
+      { name: "Zweisimmen (Gstaad)", country: "Schweiz", elevation: 947, latitude: 46.5550, longitude: 7.3740, report: "https://www.gstaad.ch/de/erleben/winter/ski-snowboard", meteobluePage: "https://www.meteoblue.com/de/wetter/woche/zweisimmen_schweiz_2657887", webcamImage: "https://images.bergfex.at/webcams/?id=15556&2", webcamPage: "https://www.bergfex.ch/gstaad/webcams/c15556/", webcamLabel: "Rinderberg Spitz", webcamProvider: "Bergfex" },
+      { name: "Belalp", country: "Schweiz", elevation: 2094, latitude: 46.3650, longitude: 7.9760, report: "https://www.belalp.ch/", meteobluePage: "https://www.meteoblue.com/de/wetter/woche/blatten-%28l%C3%B6tschen%29_schweiz_2661478", webcamImage: "https://images.bergfex.at/webcams/?id=136&2&format=12", webcamPage: "https://www.bergfex.ch/belalp/webcams/", webcamLabel: "Hohbiel", webcamProvider: "Bergfex" },
+      { name: "Saas-Fee", country: "Schweiz", elevation: 1800, latitude: 46.1080, longitude: 7.9280, report: "https://www.saas-fee.ch/de", meteobluePage: "https://www.meteoblue.com/de/wetter/woche/saas-fee_schweiz_2658898", webcamImage: "https://images.bergfex.at/webcams/?id=15338&2&format=44", webcamPage: "https://www.saas-fee.ch/de/webcam", webcamLabel: "Mittelallalin", webcamProvider: "Saas-Fee / Bergfex" },
+      { name: "Gantrisch / Gurnigel", country: "Schweiz", elevation: 1590, latitude: 46.7450, longitude: 7.4550, report: "https://www.gantrisch.ch/", meteobluePage: "https://www.meteoblue.com/de/wetter/woche/gurnigelbad_schweiz_2660438", webcamImage: "https://webcam.pdcs.ch/gurnigel2/webcam_jpg.php", webcamPage: "https://www.gantrisch.ch/webcam/", webcamLabel: "Gurnigel", webcamProvider: "Naturpark Gantrisch" },
+      { name: "Les Prés-d'Orvin", country: "Schweiz", elevation: 1020, latitude: 47.1490, longitude: 7.1720, report: "https://www.presdorvin.ch/", meteobluePage: "https://www.meteoblue.com/de/wetter/woche/les-pr%C3%A9s-d%27orvin_schweiz_7669726", webcamImage: "https://webcam.loipen.ch/llv_live.jpg", webcamPage: "https://www.loipen.ch/de/info-kontakt/webcams_panorama/", webcamLabel: "LLZ West", webcamProvider: "LLZ Les Prés-d'Orvin" },
+      { name: "Niederhorn", country: "Schweiz", elevation: 1950, latitude: 46.6980, longitude: 7.7730, report: "https://www.niederhorn.ch/", meteobluePage: "https://www.meteoblue.com/de/wetter/woche/niederhorn_schweiz_6936460", webcamImage: null, webcamPage: "https://niederhornbahn.roundshot.com/#/init-lang/de", webcamLabel: "Niederhornbahn", webcamProvider: "Roundshot" }
     ];
 
     const weatherDescriptions = {
@@ -331,9 +242,6 @@
 
     const weatherByResort = new Map();
     const grid = document.getElementById("resort-grid");
-    const webcamGrid = document.getElementById("webcam-grid");
-    const searchInput = document.getElementById("search");
-    const filterSelect = document.getElementById("filter");
     const mountainIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 19 7-13 4.2 7.5 2.1-3.5L22 19H3Z"/></svg>';
 
     function formatNumber(value, digits = 0) {
@@ -346,35 +254,23 @@
     }
 
     function renderWebcams() {
-      webcamGrid.innerHTML = resorts.map((resort, index) => `
-        <article class="webcam-card">
-          <div class="webcam-image-wrap">
-            <img class="webcam-image" data-webcam-image="${index}" alt="Webcam ${resort.webcamLabel} bei ${resort.name}" loading="lazy">
-            <span class="webcam-badge"><span class="live-dot" aria-hidden="true"></span>WEBCAM</span>
-            <div class="webcam-fallback" data-webcam-fallback="${index}" hidden>
-              <span>Webcam-Bild derzeit nicht verfügbar.</span>
-              <a href="${resort.webcamPage}" target="_blank" rel="noreferrer">Webcam beim Anbieter öffnen ↗</a>
-            </div>
-          </div>
-          <div class="webcam-info">
-            <div><h3>${resort.name} · ${resort.webcamLabel}</h3><p data-webcam-status="${index}">Bild wird geladen …</p></div>
-            <a class="webcam-source" href="${resort.webcamPage}" target="_blank" rel="noreferrer">${resort.webcamProvider} ↗</a>
-          </div>
-        </article>`).join("");
-
       resorts.forEach((resort, index) => {
-        const image = webcamGrid.querySelector(`[data-webcam-image="${index}"]`);
-        const status = webcamGrid.querySelector(`[data-webcam-status="${index}"]`);
-        const fallback = webcamGrid.querySelector(`[data-webcam-fallback="${index}"]`);
-        image.addEventListener("load", () => {
-          status.textContent = `Bild abgerufen ${new Intl.DateTimeFormat("de-CH", { hour: "2-digit", minute: "2-digit" }).format(new Date())}`;
-          fallback.hidden = true;
-        });
-        image.addEventListener("error", () => {
-          status.textContent = "Webcam-Bild nicht verfügbar";
-          fallback.hidden = false;
-        });
-        refreshWebcam(resort, image);
+        const image = grid.querySelector(`[data-webcam-image="${index}"]`);
+        const status = grid.querySelector(`[data-webcam-status="${index}"]`);
+        const fallback = grid.querySelector(`[data-webcam-fallback="${index}"]`);
+        if (!image) return;
+        if (!image.dataset.initialized) {
+          image.dataset.initialized = "true";
+          image.addEventListener("load", () => {
+            status.textContent = `Bild abgerufen ${new Intl.DateTimeFormat("de-CH", { hour: "2-digit", minute: "2-digit" }).format(new Date())}`;
+            fallback.hidden = true;
+          });
+          image.addEventListener("error", () => {
+            status.textContent = "Webcam-Bild nicht verfügbar";
+            fallback.hidden = false;
+          });
+          refreshWebcam(resort, image);
+        }
       });
     }
 
@@ -400,13 +296,33 @@
       return weatherDescriptions[code] || ["Wetter", "🌡️", "cloud"];
     }
 
+    function webcamMarkup(resort, index) {
+      return `<div>
+        <div class="card-webcam">
+          <img class="webcam-image" data-webcam-image="${index}" alt="Webcam ${resort.webcamLabel} bei ${resort.name}" loading="lazy">
+          <span class="webcam-badge"><span class="live-dot" aria-hidden="true"></span>WEBCAM</span>
+          <div class="webcam-fallback" data-webcam-fallback="${index}" hidden>
+            <span>Webcam-Bild nicht verfügbar.</span>
+            <a href="${resort.webcamPage}" target="_blank" rel="noreferrer">Beim Anbieter öffnen ↗</a>
+          </div>
+        </div>
+        <div class="card-webcam-info">
+          <span data-webcam-status="${index}">${resort.webcamLabel} · wird geladen …</span>
+          <a href="${resort.webcamPage}" target="_blank" rel="noreferrer">${resort.webcamProvider} ↗</a>
+        </div>
+      </div>`;
+    }
+
     function renderCard(resort) {
       const data = weatherByResort.get(resort.name);
       const location = `${resort.country} · ${formatNumber(resort.elevation)} m`;
+      const resortIndex = resorts.indexOf(resort);
+      const webcam = webcamMarkup(resort, resortIndex);
 
       if (data?.error) {
         return `<article class="resort-card" aria-label="${resort.name}, Wetterdaten nicht verfügbar">
           <div class="card-top"><div><div class="location">${mountainIcon}${location}</div><h3>${resort.name}</h3></div></div>
+          ${webcam}
           <div class="card-error">Wetterdaten konnten nicht geladen werden.<br>
             <button class="retry-button" type="button" data-retry="${resort.name}">Erneut versuchen</button>
           </div>
@@ -417,6 +333,7 @@
       if (!data) {
         return `<article class="resort-card" aria-label="${resort.name}, Wetterdaten werden geladen">
           <div class="card-top"><div><div class="location">${mountainIcon}${location}</div><h3>${resort.name}</h3></div><span class="loading">Lädt …</span></div>
+          ${webcam}
           <div class="weather-main"><span class="loading">Wetterdaten werden geladen</span></div>
           <div class="card-divider"></div>
           <div class="snow-row"><div class="snow-metric"><span class="loading">Schneehöhe …</span></div><div class="snow-metric"><span class="loading">Neuschnee …</span></div></div>
@@ -426,11 +343,26 @@
       const [description, icon, tone] = getCondition(data.weatherCode);
       const snowDepth = data.snowDepth === null ? "—" : `${formatNumber(data.snowDepth, 1)} cm`;
       const snowfall = data.snowfall === null ? "—" : `${formatNumber(data.snowfall, 1)} cm`;
+      const forecast = (data.forecast || []).map((day) => {
+        const [dayDescription, dayIcon] = getCondition(day.weatherCode);
+        const date = new Date(`${day.date}T12:00:00`);
+        const dayLabel = new Intl.DateTimeFormat("de-CH", { weekday: "short" }).format(date);
+        const tempMax = day.high === null ? "—" : formatTemperature(day.high);
+        const tempMin = day.low === null ? "—" : formatTemperature(day.low);
+        const snow = day.snowfall === null || day.snowfall <= 0 ? "" : `${formatNumber(day.snowfall, 1)} cm`;
+        return `<div class="forecast-day" title="${dayDescription}">
+          <span class="forecast-date">${dayLabel}</span>
+          <span class="forecast-icon" aria-hidden="true">${dayIcon}</span>
+          <span class="forecast-temp">${tempMax} / ${tempMin}</span>
+          ${snow ? `<span class="forecast-snow">${snow}</span>` : '<span class="forecast-snow">&nbsp;</span>'}
+        </div>`;
+      }).join("");
       return `<article class="resort-card" data-tone="${tone}" data-snow="${data.snowfall ?? 0}">
         <div class="card-top">
           <div><div class="location">${mountainIcon}${location}</div><h3>${resort.name}</h3></div>
           <span class="condition ${tone}">${icon} ${description}</span>
         </div>
+        ${webcam}
         <div class="weather-main">
           <div class="weather-left">
             <span class="weather-icon" aria-hidden="true">${icon}</span>
@@ -443,42 +375,18 @@
           <div class="snow-metric"><span class="metric-icon" aria-hidden="true">❄</span><span class="metric-copy"><span>Schneehöhe · Modell</span><strong>${snowDepth}</strong></span></div>
           <div class="snow-metric"><span class="metric-icon" aria-hidden="true">☃</span><span class="metric-copy"><span>Neuschnee heute</span><strong>${snowfall}</strong></span></div>
         </div>
+        <div class="forecast-label"><span>Die nächsten 5 Tage</span><a href="${resort.meteobluePage}" target="_blank" rel="noreferrer">meteoblue ↗</a></div>
+        <div class="forecast-grid">${forecast || '<span class="loading">Keine Vorschau verfügbar</span>'}</div>
         <div class="piste-row"><span class="piste-note">${mountainIcon} Pistenstatus vor Ort prüfen</span><a class="report-link" href="${resort.report}" target="_blank" rel="noreferrer">Offizielle Infos ↗</a></div>
       </article>`;
     }
 
     function render() {
-      const query = searchInput.value.trim().toLocaleLowerCase("de");
-      const filter = filterSelect.value;
-      const visible = resorts.filter((resort) => {
-        const data = weatherByResort.get(resort.name);
-        const matchesSearch = `${resort.name} ${resort.country}`.toLocaleLowerCase("de").includes(query);
-        const matchesFilter = filter === "all" || (filter === "snow" && data && data.snowfall > 0) || (filter === "sun" && data && getCondition(data.weatherCode)[2] === "sun");
-        return matchesSearch && matchesFilter;
-      });
-
-      grid.innerHTML = visible.length
-        ? visible.map(renderCard).join("")
-        : '<div class="empty-state">Keine passenden Skigebiete gefunden.</div>';
-      document.getElementById("result-count").textContent = `(${visible.length})`;
+      grid.innerHTML = resorts.map(renderCard).join("");
       grid.querySelectorAll("[data-retry]").forEach((button) => {
         button.addEventListener("click", () => loadWeather(resorts.find((resort) => resort.name === button.dataset.retry)));
       });
-    }
-
-    function updateSummary() {
-      const loaded = [...weatherByResort.values()].filter((item) => item && !item.error);
-      const snowy = loaded.filter((item) => item.snowfall > 0).length;
-      document.getElementById("summary-resorts").textContent = resorts.length;
-      document.getElementById("summary-snow").textContent = `${snowy} / ${resorts.length}`;
-      document.getElementById("summary-loaded").textContent = `${loaded.length} / ${resorts.length}`;
-      if (loaded.length === resorts.length) {
-        document.getElementById("summary-description").textContent = snowy
-          ? `Für ${snowy} ${snowy === 1 ? "Skigebiet" : "Skigebiete"} ist heute Neuschnee vorhergesagt.`
-          : "Heute ist in den ausgewählten Orten kein Neuschnee vorhergesagt.";
-      } else if (loaded.length > 0) {
-        document.getElementById("summary-description").textContent = `Wetterdaten für ${loaded.length} von ${resorts.length} Orten geladen.`;
-      }
+      renderWebcams();
     }
 
     async function loadWeather(resort) {
@@ -491,8 +399,8 @@
         elevation: resort.elevation,
         current: "temperature_2m,apparent_temperature,weather_code,wind_speed_10m",
         hourly: "snow_depth",
-        daily: "snowfall_sum,temperature_2m_max",
-        forecast_days: "1",
+        daily: "weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum",
+        forecast_days: "5",
         timezone: "auto"
       });
 
@@ -503,6 +411,13 @@
         const current = result.current;
         const depth = result.hourly?.snow_depth?.[0];
         const snowfall = result.daily?.snowfall_sum?.[0];
+        const forecast = (result.daily?.time || []).slice(0, 5).map((date, index) => ({
+          date,
+          weatherCode: Number.isFinite(result.daily?.weather_code?.[index]) ? result.daily.weather_code[index] : -1,
+          high: Number.isFinite(result.daily?.temperature_2m_max?.[index]) ? result.daily.temperature_2m_max[index] : null,
+          low: Number.isFinite(result.daily?.temperature_2m_min?.[index]) ? result.daily.temperature_2m_min[index] : null,
+          snowfall: Number.isFinite(result.daily?.snowfall_sum?.[index]) ? result.daily.snowfall_sum[index] * 100 : null
+        }));
         weatherByResort.set(resort.name, {
           temperature: Number.isFinite(current?.temperature_2m) ? current.temperature_2m : null,
           apparentTemperature: Number.isFinite(current?.apparent_temperature) ? current.apparent_temperature : null,
@@ -510,31 +425,27 @@
           windSpeed: Number.isFinite(current?.wind_speed_10m) ? current.wind_speed_10m : null,
           snowDepth: Number.isFinite(depth) ? depth * 100 : null,
           snowfall: Number.isFinite(snowfall) ? snowfall * 100 : null,
-          high: Number.isFinite(result.daily?.temperature_2m_max?.[0]) ? result.daily.temperature_2m_max[0] : null
+          high: Number.isFinite(result.daily?.temperature_2m_max?.[0]) ? result.daily.temperature_2m_max[0] : null,
+          forecast
         });
       } catch (error) {
         console.error(`Wetterdaten für ${resort.name} konnten nicht geladen werden:`, error);
         weatherByResort.set(resort.name, { error: true });
       }
       document.getElementById("updated-at").textContent = `Stand ${new Intl.DateTimeFormat("de-CH", { hour: "2-digit", minute: "2-digit" }).format(new Date())}`;
-      updateSummary();
       render();
     }
 
     document.getElementById("today-date").textContent = new Intl.DateTimeFormat("de-CH", {
       weekday: "long", day: "numeric", month: "long", year: "numeric"
     }).format(new Date());
-    searchInput.addEventListener("input", render);
-    filterSelect.addEventListener("change", render);
-    renderWebcams();
     window.setInterval(() => {
       resorts.forEach((resort, index) => {
-        const image = webcamGrid.querySelector(`[data-webcam-image="${index}"]`);
+        const image = grid.querySelector(`[data-webcam-image="${index}"]`);
         if (image) refreshWebcam(resort, image);
       });
     }, 5 * 60 * 1000);
     render();
-    updateSummary();
     resorts.forEach(loadWeather);
   </script>
 </body>
